@@ -2,11 +2,11 @@
 
 from pathlib import Path
 
-# The call: an exact Friday price, held down by the post-Fed ETF exit.
+# The call: Friday's BoJ hike lands on a market whales already sold into.
 FORECAST = (
-    "Bitcoin ends Friday, Dec 18 at $46,842 because ETF buyers pulled "
-    "$238M in two sessions after the Fed hike, leaving no bid under "
-    "the $51k rejection."
+    "Bitcoin ends Friday, Dec 18 at $45,612 because Friday's BoJ hike "
+    "to 1.50% hits a market where whales already distributed 40,000 "
+    "BTC into the bounce."
 )
 
 

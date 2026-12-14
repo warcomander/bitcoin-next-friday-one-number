@@ -2,11 +2,12 @@
 
 from pathlib import Path
 
-# The call: Friday's BoJ hike lands on a market whales already sold into.
+# The call: Friday's BoJ hike to 1.50% lands on a market where whales
+# already distributed 40,000 BTC into the bounce — no bid underneath.
 FORECAST = (
-    "Bitcoin ends Friday, Dec 18 at $45,612 because Friday's BoJ hike "
-    "to 1.50% hits a market where whales already distributed 40,000 "
-    "BTC into the bounce."
+    "Bitcoin ends Friday, Dec 18 at $45,612 because Friday's BoJ hike to "
+    "1.50% hits a market where whales already distributed 40,000 BTC "
+    "into the bounce."
 )
 
 

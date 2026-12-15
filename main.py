@@ -12,7 +12,9 @@ FORECAST = (
 
 
 def main() -> None:
-    # Deterministic and offline: the same line on every run.
+    # Guard the gate: one line, inside the character cap, never blank.
+    assert FORECAST.strip() and len(FORECAST) <= 160
+    assert "\n" not in FORECAST
     target = Path("/output/entry.txt")
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(FORECAST, encoding="utf-8")

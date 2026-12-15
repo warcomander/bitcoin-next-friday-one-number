@@ -6,6 +6,12 @@
 
 One exact Bitcoin price call for Friday, Dec 18 with one concrete reason: a $463M liquidation cascade, 85% longs, just broke $46,000 with no spot bid underneath to catch it.
 
+The thesis in one breath: forced sellers, not discretionary ones,
+set the marginal price into Friday. Longs were flushed through a
+round number that had held all week, spot buyers did not step in,
+and every bounce now meets liquidation supply before it meets a bid.
+That is why the call sits below spot instead of chasing max pain.
+
 ## Run it
 
 ```sh
